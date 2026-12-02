@@ -12,7 +12,7 @@
   "devDependencies": {
     "@types/node": "^26.6.11",
     "@vercel/ncc": "^0.45.0",
-    "typescript": "^5.9.3"
+    "typescript": "^6.0.3"
   },
   "scripts": {
     "build": "npx ncc build index.ts -o dist --license licenses.txt",
