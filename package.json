@@ -10,7 +10,7 @@
     "shielded-cli": "^0.3.0"
   },
   "devDependencies": {
-    "@types/node": "^26.6.11",
+    "@types/node": "^26.6.12",
     "@vercel/ncc": "^0.45.0",
     "typescript": "^6.0.3"
   },
